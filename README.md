@@ -24,3 +24,6 @@ Free, no account, works on phones.
 - Random Name Picker: https://spinthewheel.date/random-name-picker
 - Random Team Generator: https://spinthewheel.date/random-team-generator
 - Preset wheels library: https://spinthewheel.date/wheels
+  - [What to Eat Wheel](https://spinthewheel.date/wheels/what-to-eat) — spin for dinner ideas
+  - [Prize Draw Wheel](https://spinthewheel.date/wheels/prize-draw) — raffle and giveaway picker
+  - [Weekday Wheel](https://spinthewheel.date/wheels/weekdays) — pick a day of the week
